@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal Login — BlueGold Bank</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="banner"><img src="logo.svg" class="logo-img" alt="BlueGold Bank"></div>
+<div style="padding:22px">
+  <div class="container">
+    <h2>Personal Banking Login</h2>
+    <input placeholder="USER ID" id="uid">
+    <input placeholder="PASSWORD" type="password" id="pwd">
+    <input placeholder="MOBILE NUMBER" id="mob">
+    <button class="btn" onclick="continueFlow()">CONTINUE</button>
+    <small class="hint">Forgot password? Contact support</small>
+  </div>
+</div>
+<script>
+function continueFlow(){
+  // simple validation
+  if(!document.getElementById('uid').value){alert('Enter User ID');return;}
+  location.href='transaction.html';
+}
+</script>
+</body></html>

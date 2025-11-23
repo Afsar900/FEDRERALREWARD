@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corporate Login — BlueGold Bank</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="banner"><img src="logo.svg" class="logo-img" alt="BlueGold Bank"></div>
+<div style="padding:22px">
+  <div class="container">
+    <h2>Corporate Banking Login</h2>
+    <input placeholder="CORPORATE ID" id="cid">
+    <input placeholder="PASSWORD" type="password" id="cpwd">
+    <input placeholder="MOBILE NUMBER" id="cmob">
+    <button class="btn" onclick="continueFlow()">CONTINUE</button>
+    <small class="hint">Contact your relationship manager for help</small>
+  </div>
+</div>
+<script>
+function continueFlow(){
+  if(!document.getElementById('cid').value){alert('Enter Corporate ID');return;}
+  location.href='transaction.html';
+}
+</script>
+</body></html>

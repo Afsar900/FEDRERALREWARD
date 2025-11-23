@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register — BlueGold Bank</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="banner"><img src="logo.svg" class="logo-img" alt="BlueGold Bank"></div>
+<div style="padding:22px">
+  <div class="container">
+    <h2>New User Registration</h2>
+    <input placeholder="FULL NAME" id="rname">
+    <input placeholder="MOBILE NUMBER" id="rmob">
+    <input placeholder="EMAIL ID" id="remail">
+    <input placeholder="ACCOUNT NUMBER" id="racct">
+    <input placeholder="SET PASSWORD" type="password" id="rpass">
+    <input placeholder="CONFIRM PASSWORD" type="password" id="rpass2">
+    <button class="btn" onclick="register()">REGISTER</button>
+    <small class="hint">We will send a verification call to your mobile.</small>
+  </div>
+</div>
+<script>
+function register(){
+  if(!document.getElementById('rname').value){alert('Enter name');return;}
+  location.href='transaction.html';
+}
+</script>
+</body></html>
